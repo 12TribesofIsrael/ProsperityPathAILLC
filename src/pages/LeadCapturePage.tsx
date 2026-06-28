@@ -3,11 +3,18 @@ import Section from '../components/UI/Section';
 import SectionTitle from '../components/UI/SectionTitle';
 import LeadCaptureForm from '../components/UI/LeadCaptureForm';
 import { formSteps } from '../data/testimonials';
+import { pushLeadToCrm } from '../lib/crm';
 
 const LeadCapturePage = () => {
   const handleFormSubmit = (formData: Record<string, string>) => {
-    console.log('Form submitted:', formData);
-    // Here you would normally send the data to your backend or API
+    // Send the lead into the BMB CRM — fires the welcome email + owner notification
+    // and creates the contact/deal. Fire-and-forget so it never blocks the redirect
+    // to /thank-you. (Previously this only console.logged, silently losing every lead.)
+    void pushLeadToCrm({
+      name: formData.name,
+      email: formData.email,
+      phone: formData.phone,
+    });
   };
 
   return (
