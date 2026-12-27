@@ -53,7 +53,7 @@ const ThankYouPage = () => {
                 <div>
                   <h3 className="font-medium">Receive Your Custom Roadmap</h3>
                   <p className="text-gray-600">
-                    After your call, we'll create a personalized plan to repair your credit, access funding, and build wealth.
+                    After your call, we'll create a personalized plan to improve your credit, access funding, and build wealth.
                   </p>
                 </div>
               </li>

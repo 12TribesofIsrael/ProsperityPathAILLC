@@ -21,6 +21,6 @@ export const faqs = [
   },
   {
     question: "Do you offer credit repair?",
-    answer: "We offer credit consulting services to empower and assist you with improving your credit score, however we do not offer credit repair as a service. We have trusted credit restoration partners we can refer you to."
+    answer: "Credit restoration is provided through a partner company that we chose carefully and believe in. Prosperity Path AI is an affiliate of that company, which means we may be compensated when you enroll through us. You are never handed off and forgotten: we remain your point of contact, and we provide credit consulting and guidance alongside their work."
   }
 ];

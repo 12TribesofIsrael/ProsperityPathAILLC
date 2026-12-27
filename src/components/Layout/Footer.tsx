@@ -117,7 +117,7 @@ const Footer: React.FC = () => {
             <ul className="space-y-2">
               <li className="flex items-center space-x-3 text-gray-300">
                 <Mail size={16} />
-                <span>info@prosperitypathai.com</span>
+                <a href="mailto:info@bornmadebosses.com" className="hover:text-white transition-colors">info@bornmadebosses.com</a>
               </li>
               <li className="flex items-center space-x-3 text-gray-300">
                 <Phone size={16} />

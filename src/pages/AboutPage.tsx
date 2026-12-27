@@ -78,7 +78,7 @@ const AboutPage = () => {
             <div className="card">
               <h3 className="text-xl font-semibold mb-4 text-primary-600">Our Mission</h3>
               <p className="text-gray-700">
-                Our mission is to empower God-fearing individuals and families to overcome financial limitations, including poor credit and lack of financial knowledge. We guide them to achieve a 700+ credit score and leverage it for significant funding and asset building, enabling true economic freedom, empowerment, and the creation of lasting generational wealth. This is accomplished through our faith-aligned Prosperity Path AI™ system, designed for proven results and backed by a 100% refund guarantee if credit score improvement is not seen within 6 months upon completion of the program steps.
+                Our mission is to empower God-fearing individuals and families to overcome financial limitations, including poor credit and lack of financial knowledge. We guide them to achieve a 700+ credit score and leverage it for significant funding and asset building, enabling true economic freedom, empowerment, and the creation of lasting generational wealth. This is accomplished through our faith-aligned Prosperity Path AI™ system, designed for proven results, together with the trusted partners we work alongside.
               </p>
             </div>
           </div>

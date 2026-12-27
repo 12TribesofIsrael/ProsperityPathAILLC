@@ -39,8 +39,8 @@ const LandingPage = () => {
     },
     { 
       icon: <Shield size={16} />, 
-      title: "100% Guaranteed", 
-      description: "Full refund if your credit doesn't rise in 6 months" 
+      title: "Trusted Partners", 
+      description: "Credit restoration by a company we stand behind" 
     },
     { 
       icon: <Users size={16} />, 
@@ -58,8 +58,8 @@ const LandingPage = () => {
     },
     {
       number: 2,
-      title: "Repair & Rebuild",
-      description: "Follow the blueprint to fix credit, achieve excellence, and prepare for blessing.",
+      title: "Restore & Rebuild",
+      description: "Our trusted credit restoration partner goes to work on your credit while we guide you to rebuild, achieve excellence, and prepare for blessing.",
       icon: <Sparkles size={32} />
     },
     {
@@ -77,8 +77,8 @@ const LandingPage = () => {
       icon: <BookOpen size={40} />
     },
     {
-      title: "Results Guaranteed",
-      description: "We offer a 100% refund if your credit doesn't rise in 6 months. Our system works with faith and diligence.",
+      title: "A Partner You Can Trust",
+      description: "Credit restoration is handled by an established company we have partnered with and believe in. As their affiliate, we stay by your side as your point of contact from start to finish.",
       icon: <Shield size={40} />
     },
     {
@@ -98,7 +98,7 @@ const LandingPage = () => {
     },
     {
       title: "Build Generational Legacy",
-      description: "We don't just fix credit—we provide a complete system to build lasting prosperity for your family.",
+      description: "We go beyond credit—we provide a complete system to build lasting prosperity for your family.",
       icon: <Sparkles size={40} />
     }
   ];
@@ -107,7 +107,7 @@ const LandingPage = () => {
     <>
       <HeroSection 
         headline="Unlock Financial Freedom Through Faith-Aligned Principles and Modern Technology"
-        subheadline="The only AI-powered system designed to help God-fearing individuals and families repair credit, access funding, and build generational wealth—with Biblical principles, real results, and zero risk."
+        subheadline="The only AI-powered system designed to help God-fearing individuals and families improve their credit, access funding, and build generational wealth—with Biblical principles and real results."
         ctaText="Get Started Free"
         ctaLink="#get-started"
         imageSrc={`${basePath}images/family-1.png`}

@@ -96,9 +96,9 @@ export const formSteps = [
         type: "select",
         required: true,
         options: [
-          { value: "credit-repair", label: "Credit Repair" },
+          { value: "credit-repair", label: "Credit Restoration" },
           { value: "funding", label: "Business Funding" },
-          { value: "both", label: "Both Credit Repair & Funding" },
+          { value: "both", label: "Both Credit Restoration & Funding" },
           { value: "not-sure", label: "Not sure yet - need guidance" },
         ],
       },
