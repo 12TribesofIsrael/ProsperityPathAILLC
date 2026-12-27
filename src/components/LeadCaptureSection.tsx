@@ -1,35 +1,27 @@
 import React from 'react';
+import LeadCaptureForm from './UI/LeadCaptureForm';
+import { formSteps } from '../data/testimonials';
+import { leadFromForm, pushLeadToCrm } from '../lib/crm';
 
+// The "Get Started" section every button on the site scrolls to.
+//
+// Until 2026-12 this held two third-party embeds (a Credit Repair Cloud web-lead
+// iframe and a GoHighLevel booking calendar), so leads went to those systems and
+// never reached the BMB CRM. It now uses the site's own form, which posts straight
+// to the Prosperity Path sub-account of the BMB CRM (see lib/crm.ts).
 const LeadCaptureSection: React.FC = () => (
-  <section id="get-started" className="w-full bg-gray-50 py-12 px-2 flex flex-col items-center">
-    <h2 className="text-2xl md:text-3xl font-bold text-primary-700 mb-8 text-center">
-      Get Started: Book Your Free Consultation & Submit Your Info
+  <section id="get-started" className="w-full bg-gray-50 py-12 px-4 flex flex-col items-center scroll-mt-24">
+    <h2 className="text-2xl md:text-3xl font-bold text-primary-700 mb-3 text-center">
+      Get Started: Request Your Free Consultation
     </h2>
-    <div className="w-full max-w-4xl mx-auto mb-8 bg-white rounded-lg shadow-lg p-4 md:p-8">
-      <iframe 
-        className="webform-frame w-full" 
-        name="frame_webform" 
-        id="frame_webform" 
-        src="https://www.secureclientaccess.com//weblead/postcrc/NGU3YTU1MzA0ZjQ0NmIzMzRlNTQ1NTMx/RmlsbCBvdXQgdGhpcyBmb3JtIGZvciBhIGZyZWUgY29uc3VsdGF0aW9u/en" 
-        height="700" 
-        width="100%" 
-        style={{ background: 'transparent', minWidth: '300px', maxWidth: '100%' }} 
-        frameBorder={0}
-        title="Lead Capture Form"
-      ></iframe>
-    </div>
-    <div className="text-center text-lg font-semibold text-primary-700 mb-4">Schedule your call with us today!</div>
-    <div className="w-full max-w-4xl mx-auto bg-white rounded-lg shadow-lg p-4 md:p-8">
-      <iframe 
-        src="https://api.leadconnectorhq.com/widget/booking/hH557530DhMfXC5WOVU2" 
-        style={{ width: '100%', border: 'none', overflow: 'hidden', minHeight: '500px' }} 
-        scrolling="no" 
-        id="msgsndr-calendar"
-        title="Schedule a Call"
-      ></iframe>
-      <script src="https://link.msgsndr.com/js/embed.js" type="text/javascript"></script>
-    </div>
+    <p className="text-gray-600 text-center max-w-xl mb-8">
+      Answer a few quick questions and a member of our team will reach out to you.
+    </p>
+    <LeadCaptureForm
+      steps={formSteps}
+      onSubmit={(formData) => pushLeadToCrm(leadFromForm(formSteps, formData))}
+    />
   </section>
 );
 
-export default LeadCaptureSection; 
+export default LeadCaptureSection;

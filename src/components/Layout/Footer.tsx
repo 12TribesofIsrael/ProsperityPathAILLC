@@ -135,7 +135,7 @@ const Footer: React.FC = () => {
           <div className="flex flex-col space-y-4">
             <div className="flex flex-col md:flex-row justify-between items-center">
               <p className="text-gray-400 text-sm">
-                ©2025 Prosperity Path AI LLC
+                ©{new Date().getFullYear()} Prosperity Path AI LLC
               </p>
               <div className="flex space-x-6 mt-4 md:mt-0 text-sm text-gray-400">
                 <a href="#" className="hover:text-gray-300 transition-colors">Privacy Policy</a>

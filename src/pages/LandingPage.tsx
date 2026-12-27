@@ -40,7 +40,7 @@ const LandingPage = () => {
     { 
       icon: <Shield size={16} />, 
       title: "100% Guaranteed", 
-      description: "Full refund if your credit doesn't improve" 
+      description: "Full refund if your credit doesn't rise in 6 months" 
     },
     { 
       icon: <Users size={16} />, 

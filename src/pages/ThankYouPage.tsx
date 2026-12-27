@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Check, Calendar, ArrowRight } from 'lucide-react';
+import { Check } from 'lucide-react';
 import Section from '../components/UI/Section';
 
 const ThankYouPage = () => {
@@ -39,9 +39,9 @@ const ThankYouPage = () => {
                   2
                 </div>
                 <div>
-                  <h3 className="font-medium">Book Your Strategy Call</h3>
+                  <h3 className="font-medium">We'll Reach Out to You</h3>
                   <p className="text-gray-600">
-                    Select a time below to speak with one of our financial experts who will analyze your situation and create a custom plan.
+                    A member of our team will contact you within 24 hours to set up your free strategy call, where we review your situation and build a custom plan.
                   </p>
                 </div>
               </li>
@@ -60,63 +60,10 @@ const ThankYouPage = () => {
             </ol>
           </div>
           
-          <div className="bg-primary-50 p-8 rounded-lg border border-primary-100 mb-12">
-            <h2 className="text-xl font-semibold mb-4 flex items-center justify-center">
-              <Calendar size={24} className="mr-2 text-primary-500" />
-              Schedule Your Free Strategy Call
-            </h2>
-            
-            <p className="text-gray-600 mb-6">
-              Select a convenient time to speak with one of our financial experts:
-            </p>
-            
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-lg mx-auto">
-              <a 
-                href="#" 
-                className="block p-3 bg-white border border-gray-200 rounded hover:border-primary-300 hover:shadow transition-all text-center"
-              >
-                Tomorrow<br />
-                <span className="font-medium">10:00 AM - 11:00 AM</span>
-              </a>
-              
-              <a 
-                href="#" 
-                className="block p-3 bg-white border border-gray-200 rounded hover:border-primary-300 hover:shadow transition-all text-center"
-              >
-                Tomorrow<br />
-                <span className="font-medium">2:00 PM - 3:00 PM</span>
-              </a>
-              
-              <a 
-                href="#" 
-                className="block p-3 bg-white border border-gray-200 rounded hover:border-primary-300 hover:shadow transition-all text-center"
-              >
-                Wednesday<br />
-                <span className="font-medium">11:00 AM - 12:00 PM</span>
-              </a>
-              
-              <a 
-                href="#" 
-                className="block p-3 bg-white border border-gray-200 rounded hover:border-primary-300 hover:shadow transition-all text-center"
-              >
-                Wednesday<br />
-                <span className="font-medium">4:00 PM - 5:00 PM</span>
-              </a>
-            </div>
-            
-            <p className="text-sm text-gray-500 mt-4">
-              Can't find a suitable time? <a href="#" className="text-primary-600 hover:underline">Click here</a> to see more options.
-            </p>
-          </div>
-          
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link to="/" className="btn-outline flex items-center gap-2">
               Return to Homepage
             </Link>
-            <a href="#" className="btn-primary flex items-center gap-2">
-              Join Our Facebook Community
-              <ArrowRight size={16} />
-            </a>
           </div>
         </div>
       </Section>

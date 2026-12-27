@@ -3,19 +3,14 @@ import Section from '../components/UI/Section';
 import SectionTitle from '../components/UI/SectionTitle';
 import LeadCaptureForm from '../components/UI/LeadCaptureForm';
 import { formSteps } from '../data/testimonials';
-import { pushLeadToCrm } from '../lib/crm';
+import { leadFromForm, pushLeadToCrm } from '../lib/crm';
 
 const LeadCapturePage = () => {
-  const handleFormSubmit = (formData: Record<string, string>) => {
-    // Send the lead into the BMB CRM — fires the welcome email + owner notification
-    // and creates the contact/deal. Fire-and-forget so it never blocks the redirect
-    // to /thank-you. (Previously this only console.logged, silently losing every lead.)
-    void pushLeadToCrm({
-      name: formData.name,
-      email: formData.email,
-      phone: formData.phone,
-    });
-  };
+  // Send the lead into the BMB CRM (contact + pipeline deal + welcome email + owner
+  // notification). Awaited: the form only moves on to /thank-you once the CRM has
+  // accepted the lead, and shows the reason if it has not.
+  const handleFormSubmit = (formData: Record<string, string>) =>
+    pushLeadToCrm(leadFromForm(formSteps, formData));
 
   return (
     <div className="pt-24 pb-16">
