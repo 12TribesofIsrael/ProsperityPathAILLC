@@ -138,8 +138,8 @@ const Footer: React.FC = () => {
                 ©{new Date().getFullYear()} Prosperity Path AI LLC
               </p>
               <div className="flex space-x-6 mt-4 md:mt-0 text-sm text-gray-400">
-                <a href="#" className="hover:text-gray-300 transition-colors">Privacy Policy</a>
-                <a href="#" className="hover:text-gray-300 transition-colors">Terms of Service</a>
+                <Link to="/privacy" className="hover:text-gray-300 transition-colors">Privacy Policy</Link>
+                <Link to="/terms" className="hover:text-gray-300 transition-colors">Terms of Service</Link>
               </div>
             </div>
             <div className="text-xs text-gray-500 mt-4">

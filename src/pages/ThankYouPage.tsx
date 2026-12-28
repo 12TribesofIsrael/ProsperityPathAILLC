@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Check } from 'lucide-react';
 import Section from '../components/UI/Section';
+import BookingEmbed from '../components/UI/BookingEmbed';
 
 const ThankYouPage = () => {
   return (
@@ -39,9 +40,9 @@ const ThankYouPage = () => {
                   2
                 </div>
                 <div>
-                  <h3 className="font-medium">We'll Reach Out to You</h3>
+                  <h3 className="font-medium">Pick a Time for Your Free Consultation</h3>
                   <p className="text-gray-600">
-                    A member of our team will contact you within 24 hours to set up your free strategy call, where we review your situation and build a custom plan.
+                    Choose a time below and we will call you then to review your situation and build a custom plan. If you would rather not pick a time now, a member of our team will contact you within 24 hours.
                   </p>
                 </div>
               </li>
@@ -60,6 +61,11 @@ const ThankYouPage = () => {
             </ol>
           </div>
           
+          <div className="mb-8">
+            <h2 className="text-2xl font-semibold mb-4">Book Your Free Consultation</h2>
+            <BookingEmbed />
+          </div>
+
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link to="/" className="btn-outline flex items-center gap-2">
               Return to Homepage

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { ArrowRight, Check } from 'lucide-react';
 
 interface FormStep {
@@ -215,6 +215,12 @@ const LeadCaptureForm: React.FC<LeadCaptureFormProps> = ({ steps, onSubmit }) =>
             {!submitting && <ArrowRight size={16} />}
           </button>
         </div>
+
+        <p className="mt-6 text-xs text-gray-500 text-center">
+          By sending this form you agree to our{' '}
+          <Link to="/terms" className="underline hover:text-gray-700">Terms of Service</Link> and{' '}
+          <Link to="/privacy" className="underline hover:text-gray-700">Privacy Policy</Link>.
+        </p>
       </form>
     </div>
   );
