@@ -9,7 +9,7 @@ import { CONTACT_ADDRESS, CONTACT_EMAIL, CONTACT_PHONE } from '../data/contact';
 const TermsPage: React.FC = () => (
   <LegalPage
     title="Terms of Service"
-    effectiveDate="December 27, 2026"
+    effectiveDate="December 30, 2026"
     intro={
       <p>
         These terms cover your use of theprosperitypathai.com, the website of Prosperity Path AI
@@ -57,8 +57,8 @@ const TermsPage: React.FC = () => (
         body: (
           <p>
             Credit restoration services are provided by a partner company, not by Prosperity
-            Path AI. We are an affiliate of that company and may be compensated when you enroll
-            through us. If you choose to enroll, your agreement for those services is with the
+            Path AI. We are an affiliate of that company. If you choose to enroll, your
+            agreement for those services is with the
             partner company, under its own terms, and it is responsible for the services it
             provides. We remain available to you as a point of contact.
           </p>

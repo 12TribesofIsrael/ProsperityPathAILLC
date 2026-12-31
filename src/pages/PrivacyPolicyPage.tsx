@@ -9,7 +9,7 @@ import { CONTACT_ADDRESS, CONTACT_EMAIL, CONTACT_PHONE } from '../data/contact';
 const PrivacyPolicyPage: React.FC = () => (
   <LegalPage
     title="Privacy Policy"
-    effectiveDate="December 27, 2026"
+    effectiveDate="December 30, 2026"
     intro={
       <>
         <p>
@@ -98,9 +98,9 @@ const PrivacyPolicyPage: React.FC = () => (
                 <strong>Our credit restoration partner.</strong> Credit restoration is provided
                 by a partner company, and Prosperity Path AI is an affiliate of that company. If
                 you decide to move forward with credit restoration, we share the information
-                needed to introduce you to that partner and get you started. We may be
-                compensated when you enroll through us. Once you become their client, the
-                partner's own privacy policy applies to the information you give them.
+                needed to introduce you to that partner and get you started. Once you become
+                their client, the partner's own privacy policy applies to the information you
+                give them.
               </li>
               <li>
                 <strong>When the law requires it.</strong> We may disclose information if we are

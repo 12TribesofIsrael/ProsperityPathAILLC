@@ -144,7 +144,7 @@ const Footer: React.FC = () => {
             </div>
             <div className="text-xs text-gray-500 mt-4">
               <p className="mb-2">Results may vary and testimonials are not claimed to represent typical results. All testimonials are real. These results are meant as a showcase of what the best clients have done and should not be taken as average or typical results.</p>
-              <p>You should assume that products, programs or personal recommendations made, may result in compensation paid to me by those I recommend. You should perform your own due diligence and use your own best judgment prior to making any investment decision pertaining to your business. By virtue of visiting this site or interacting with any portion of this site, you agree that you're fully responsible for the investments you make and any outcomes that may result.</p>
+              <p>You should perform your own due diligence and use your own best judgment prior to making any investment decision pertaining to your business. By virtue of visiting this site or interacting with any portion of this site, you agree that you're fully responsible for the investments you make and any outcomes that may result.</p>
             </div>
           </div>
         </div>

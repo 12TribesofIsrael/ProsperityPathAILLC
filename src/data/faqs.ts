@@ -21,6 +21,6 @@ export const faqs = [
   },
   {
     question: "Do you offer credit repair?",
-    answer: "Credit restoration is provided through a partner company that we chose carefully and believe in. Prosperity Path AI is an affiliate of that company, which means we may be compensated when you enroll through us. You are never handed off and forgotten: we remain your point of contact, and we provide credit consulting and guidance alongside their work."
+    answer: "Credit restoration is provided through a partner company that we chose carefully and believe in. Prosperity Path AI is an affiliate of that company. You are never handed off and forgotten: we remain your point of contact, and we provide credit consulting and guidance alongside their work."
   }
 ];
